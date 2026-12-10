@@ -1,18 +1,10 @@
 # CRUD PHP
 
-Proyecto base en PHP 8.1+ con PDO, PostgreSQL y arquitectura simple basada en SOLID.
-
-## Requisitos
-
-- PHP 8.1 o superior.
-- PostgreSQL.
-- Extensiones PHP `pdo` y `pdo_pgsql`.
-- Apache con `mod_rewrite` habilitado.
+Proyecto base en PHP 8.1+ con PDO, PostgreSQL y arquitectura simple MVC
 
 ## 🎥 Demostración del proyecto ArquitecturaMVC
 
-[![Ver demostración del proyecto](https://drive.google.com/thumbnail?id=1MAqcCSTZ1cHcw55Ti2-7hbHhNuALwaxw&sz=w1000)](https://drive.google.com/file/d/1MAqcCSTZ1cHcw55Ti2-7hbHhNuALwaxw/view)
-
+[![Ver demostración del proyecto](https://drive.google.com/thumbnail?id=1UJWWyAsUNzY2QZzZMg-gbBlxWPMf_KIw&sz=w1000)](https://drive.google.com/file/d/1UJWWyAsUNzY2QZzZMg-gbBlxWPMf_KIw/view)
 
 ## Capas
 
@@ -22,6 +14,13 @@ Proyecto base en PHP 8.1+ con PDO, PostgreSQL y arquitectura simple basada en SO
 - `Entities`: objetos que representan los registros.
 - `Views`: HTML.
 - `Core`: utilidades generales.
+
+## Requisitos
+
+- PHP 8.1 o superior.
+- PostgreSQL.
+- Extensiones PHP `pdo` y `pdo_pgsql`.
+- Apache con `mod_rewrite` habilitado.
 
 ## Seguridad
 
