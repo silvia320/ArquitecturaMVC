@@ -9,9 +9,9 @@ Proyecto base en PHP 8.1+ con PDO, PostgreSQL y arquitectura simple basada en SO
 - Extensiones PHP `pdo` y `pdo_pgsql`.
 - Apache con `mod_rewrite` habilitado.
 
-## Video CRUD y aplicacion MVC
+## 🎥 Demostración del proyecto ArquitecturaMVC
 
-
+[![Ver demostración del proyecto](https://drive.google.com/thumbnail?id=1MAqcCSTZ1cHcw55Ti2-7hbHhNuALwaxw&sz=w1000)](https://drive.google.com/file/d/1MAqcCSTZ1cHcw55Ti2-7hbHhNuALwaxw/view)
 
 
 ## Capas
