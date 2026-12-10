@@ -11,8 +11,13 @@ Proyecto base en PHP 8.1+ con PDO, PostgreSQL y arquitectura simple basada en SO
 
 ## 🎥 Demostración del proyecto ArquitecturaMVC
 
-[![Ver demostración del proyecto](https://drive.google.com/thumbnail?id=1MAqcCSTZ1cHcw55Ti2-7hbHhNuALwaxw&sz=w1000)](https://drive.google.com/file/d/1MAqcCSTZ1cHcw55Ti2-7hbHhNuALwaxw/view)
-
+<iframe
+  src="https://drive.google.com/file/d/1MAqcCSTZ1cHcw55Ti2-7hbHhNuALwaxw/preview"
+  width="100%"
+  height="480"
+  allow="autoplay"
+  allowfullscreen>
+</iframe>
 
 ## Capas
 
