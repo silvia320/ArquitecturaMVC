@@ -10,8 +10,9 @@ Proyecto base en PHP 8.1+ con PDO, PostgreSQL y arquitectura simple basada en SO
 - Apache con `mod_rewrite` habilitado.
 
 ## Video CRUD y aplicacion MVC
-<video src="./video.mp4" controls width="100%">
-</video>
+
+
+
 
 ## Capas
 
